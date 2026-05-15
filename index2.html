@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Elegir Equipos</title>
+
+    <link rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Elegí los equipos </h1>
+
+        <h2>Equipo 1</h2>
+
+        <select id="equipo1">
+
+            <option>River</option>
+            <option>Boca</option>
+            <option>Belgrano</option>
+            <option>Real Madrid</option>
+            <option>Barcelona</option>
+            <option>Manchester City</option>
+            <option>Liverpool</option>
+
+        </select>
+
+        <br><br>
+
+        <h2>Equipo 2</h2>
+
+        <select id="equipo2">
+
+            <option>River</option>
+            <option>Boca</option>
+            <option>Belgrano</option>
+            <option>Real Madrid</option>
+            <option>Barcelona</option>
+            <option>Manchester City</option>
+            <option>Liverpool</option>
+
+        </select>
+
+        <br><br>
+
+        <button onclick="guardarEquipos()">
+
+            Simular Partido
+
+        </button>
+
+        <br><br><br>
+
+        <h1>Ligas de Fútbol </h1>
+
+        <p>
+            Toca el enlace que quieras para conocer mas sobre su formato y liga
+        </p>
+
+        <button onclick="mostrarLiga('https://www.ligaprofesional.ar/')">
+
+            Liga Argentina
+
+        </button>
+
+        <button onclick="mostrarLiga('https://www.laliga.com/es-ES')">
+
+            Liga Española
+
+        </button>
+
+        <button onclick="mostrarLiga('https://www.premierleague.com/')">
+
+            Premier League
+
+        </button>
+
+    </div>
+
+    <script src="codigo.js"></script>
+
+</body>
+
+</html>
